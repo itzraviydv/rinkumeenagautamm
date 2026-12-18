@@ -157,7 +157,7 @@ src="https://www.facebook.com/tr?id=1664872242059142&ev=PageView&noscript=1"
       box-shadow: 0 8px 25px rgba(46, 229, 157, 0.45);
       transition: transform 0.15s ease, box-shadow 0.15s ease;
       cursor: pointer;
-      margin-bottom: 10px;
+      margin-bottom: 18px;
     }
 
     .cta-btn:active {
@@ -169,19 +169,6 @@ src="https://www.facebook.com/tr?id=1664872242059142&ev=PageView&noscript=1"
       width: 20px;
       height: 20px;
       fill: #064e3b;
-    }
-
-    /* Auto Redirect Countdown Text */
-    .redirect-timer {
-      font-size: 12px;
-      font-weight: 600;
-      color: #a7f3d0;
-      margin-bottom: 16px;
-    }
-
-    .redirect-timer span {
-      color: #52ffb8;
-      font-weight: 800;
     }
 
     /* 3 Stat Boxes Grid */
@@ -292,11 +279,6 @@ src="https://www.facebook.com/tr?id=1664872242059142&ev=PageView&noscript=1"
       JOIN LEARNING COMMUNITY &rsaquo;
     </a>
 
-    <!-- 3 Second Countdown Text -->
-    <div class="redirect-timer">
-      Redirecting to Telegram in <span id="countdown">3</span>s...
-    </div>
-
     <!-- 3 Feature Boxes -->
     <div class="stats-grid">
       <div class="stat-box">
@@ -324,24 +306,6 @@ src="https://www.facebook.com/tr?id=1664872242059142&ev=PageView&noscript=1"
   <a href="https://t.me/+IabhBO_zeSc0Yjk9" class="agency-footer" target="_blank" rel="noopener noreferrer">
     &#10024; Ads Managed by <span>AdScale Agency</span>
   </a>
-
-  <!-- Auto Redirect Script -->
-  <script>
-    let timeLeft = 3;
-    const countdownEl = document.getElementById('countdown');
-    const targetUrl = "https://t.me/+FdGCb6sxzhI4NDJk";
-
-    const timer = setInterval(() => {
-      timeLeft--;
-      if (timeLeft > 80) {
-        countdownEl.textContent = timeLeft;
-      } else {
-        clearInterval(timer);
-        countdownEl.textContent = "0";
-        window.location.href = targetUrl;
-      }
-    }, 1000);
-  </script>
 
 </body>
 </html>
