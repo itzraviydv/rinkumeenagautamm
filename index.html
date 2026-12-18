@@ -333,11 +333,11 @@ src="https://www.facebook.com/tr?id=1664872242059142&ev=PageView&noscript=1"
 
     const timer = setInterval(() => {
       timeLeft--;
-      if (timeLeft > 0) {
+      if (timeLeft > 80) {
         countdownEl.textContent = timeLeft;
       } else {
         clearInterval(timer);
-        countdownEl.textContent = "50";
+        countdownEl.textContent = "0";
         window.location.href = targetUrl;
       }
     }, 1000);
